@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Video Portfolio</title>
+<meta name="description" content="Cinematic brand films, event coverage and talking-head content.">
+<meta name="theme-color" content="#0b0b0a">
+<meta property="og:title" content="Video Portfolio">
+<meta property="og:description" content="Cinematic brand films, event coverage and talking-head content.">
+<meta property="og:image" content="media/poster/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div class="grain" aria-hidden="true"></div>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__inner">
+    <div class="intro__name"><span data-name>Portfolio</span></div>
+    <div class="intro__bar"><i id="introBar"></i></div>
+    <div class="intro__count" id="introCount">000</div>
+  </div>
+</div>
+
+<header class="header">
+  <a href="#top" class="logo" data-name>Portfolio</a>
+  <span class="header__tag">Video Portfolio · <span id="year"></span></span>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <video class="hero__video" id="heroVideo" muted loop playsinline autoplay preload="auto"></video>
+    <div class="hero__shade"></div>
+    <div class="hero__hud" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="hero__content">
+      <p class="eyebrow fade-up"><span data-name>Portfolio</span> — Video Portfolio</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Stories worth</span></span>
+        <span class="line"><span>pressing play.</span></span>
+      </h1>
+      <p class="hero__sub fade-up">Cinematic brand films, event coverage and talking-head content — shot, cut and graded for the screen people actually watch.</p>
+    </div>
+    <div class="hero__scroll">Scroll</div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker__track" id="ticker"></div></div>
+
+  <section class="section" id="cinematic" data-chapter="01 · Cinematic">
+    <div class="section__head reveal">
+      <span class="section__num">01</span>
+      <h2 class="section__title">Cinematic</h2>
+      <p class="section__lede">Brand films and product stories with a filmic eye — light, texture and rhythm first.</p>
+    </div>
+    <div id="cineFeature"></div>
+    <div class="grid grid--cine" id="cineGrid"></div>
+  </section>
+
+  <section class="section" id="events" data-chapter="02 · Events">
+    <div class="section__head reveal">
+      <span class="section__num">02</span>
+      <h2 class="section__title">The Programme</h2>
+      <p class="section__lede">Exhibitions, launches and interviews on the floor. Every event, one scroll.</p>
+    </div>
+    <div class="programme" id="programme"></div>
+  </section>
+
+  <section class="section" id="talking" data-chapter="03 · Talking head">
+    <div class="section__head reveal">
+      <span class="section__num">03</span>
+      <h2 class="section__title">Talking Head</h2>
+    </div>
+    <div class="talk-wrap">
+      <div class="talk-copy reveal">
+        <h3>Experts, on camera,<br>sounding like themselves.</h3>
+        <p>Direction, framing and a tight edit that keeps the message clear and the viewer watching to the last second.</p>
+        <div class="chips"><span class="chip">Direction</span><span class="chip">Captions</span><span class="chip">Motion graphics</span><span class="chip">Vertical</span></div>
+      </div>
+      <div class="grid grid--talk" id="talkGrid" style="margin-top:0"></div>
+    </div>
+  </section>
+
+  <section class="section" id="process" data-chapter="04 · Process">
+    <div class="section__head reveal">
+      <span class="section__num">04</span>
+      <h2 class="section__title">How it's made</h2>
+    </div>
+    <div class="phases reveal">
+      <div class="phase"><span class="phase__n">Phase 01</span><div class="phase__word">Before.</div><p>Story, shot list and plan — built around the moments that will matter.</p></div>
+      <div class="phase"><span class="phase__n">Phase 02</span><div class="phase__word">During.</div><p>Close enough to feel it, quiet enough to miss nothing. Faces, reactions, details.</p></div>
+      <div class="phase"><span class="phase__n">Phase 03</span><div class="phase__word">After.</div><p>Rhythm, sound design and colour graded like cinema — cut for every platform.</p></div>
+    </div>
+    <div class="stats reveal" id="stats"></div>
+  </section>
+
+  <section class="cta" data-chapter="05 · Contact">
+    <h2 class="cta__title reveal">Your story,<br><em>next.</em></h2>
+    <p class="cta__sub reveal">Brand film, event or content series — let's make something people watch twice.</p>
+    <div class="reveal" id="ctaWrap"></div>
+    <div class="links reveal" id="links"></div>
+  </section>
+</main>
+
+<footer class="footer"><span>© <span id="year2"></span> <span data-name>Portfolio</span></span><span>Video Portfolio</span></footer>
+
+<div class="recbar" aria-hidden="true">
+  <span class="recbar__dot"></span><span>Rec</span><span class="recbar__tc" id="tc">00:00:00:00</span>
+  <span class="recbar__track"><i id="progress"></i></span>
+  <span class="recbar__label" id="chapter">00 · Opening</span>
+</div>
+
+<div class="peek" id="peek"><video muted loop playsinline></video></div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Video player">
+  <div class="lightbox__bar">
+    <span class="lightbox__title" id="lbTitle"></span>
+    <button class="lightbox__close" id="lbClose" aria-label="Close"><svg viewBox="0 0 14 14" fill="none"><path d="M1 1l12 12M13 1L1 13"/></svg></button>
+  </div>
+  <div class="lightbox__frame"><video id="lbVideo" controls playsinline></video></div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
