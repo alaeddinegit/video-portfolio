@@ -1,6 +1,6 @@
 /* ───── Edit these to personalise the portfolio ───── */
 window.SITE = {
-  name: "Portfolio",          // shown in the logo, intro, hero and footer
+  name: "Youba",              // shown in the logo, intro, hero and footer
   email: "",                  // e.g. "hello@example.com" → shows the "Start your project" button
   whatsapp: "",               // e.g. "213555000000" (used only if email is empty)
   links: [                    // e.g. ["Instagram", "https://instagram.com/…"]
